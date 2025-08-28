@@ -1,0 +1,10 @@
+{
+    "mr_normalization": {
+        "slope": 598.0,
+        "intercept": 0
+    },
+    "ct_normalization": {
+        "slope": 2164.0,
+        "intercept": 1024
+    }
+}
